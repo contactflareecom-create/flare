@@ -13,7 +13,7 @@ A static website (plain HTML, CSS and JS) with no build step. Upload the folder 
 | `crm-glossary.html` | 57 CRM terms with linkable anchors (SEO/AEO) |
 | `faq.html` | 19 questions with FAQ structured data |
 | `book.html` | 3-step qualification form (the conversion page) |
-| `thank-you.html` | Embedded calendar for booking a time (not indexed) |
+| `thank-you.html` | Confirmation after the form; embeds a Cal.com/Calendly calendar if one is set in `config.js` (not indexed) |
 | `privacy.html` | Privacy notice for the form |
 | `robots.txt`, `sitemap.xml`, `llms.txt` | Crawler and AI-assistant files |
 
@@ -54,9 +54,19 @@ No testimonials, client logos, case studies, project counts or performance stati
 
 The sample pipeline and dealer dashboards in the hero sections are labelled "Sample data · illustrative".
 
+## For the developer: deploy from this repo
+
+Plain static files, no build step. `netlify.toml` is included, so connecting the repo is enough:
+
+1. Netlify → **Add new site → Import an existing project → GitHub** → pick this repo. Leave the build command empty; the publish directory is `.` (already set in `netlify.toml`). Every push to `main` then redeploys automatically.
+2. Add the custom domain and DNS as in the steps below (skip the drag-and-drop in step 1).
+3. **If the domain changes** (the owner may move to `flareapps.in`): the domain is hard-coded in canonical tags, Open Graph tags, JSON-LD, `sitemap.xml`, `robots.txt` and `llms.txt`. Replace every `https://flaremarketing.in` in the repo, then add the old domain in Netlify as a redirect to the new one.
+4. Site settings (WhatsApp number, email, booking link, form endpoint) live in `assets/js/config.js`.
+5. `README.md`, `serve.js` and `netlify.toml` are blocked from being served by redirect rules in `netlify.toml`.
+
 ## Going live (Namecheap domain + Netlify hosting)
 
-1. Go to https://app.netlify.com/drop, sign up, and drag the **`flare-site-upload`** folder (next to this one) onto the page. You get a link like `something.netlify.app`.
+1. Go to https://app.netlify.com/drop, sign up, and drag the **`flare-site-upload`** folder (next to this one) onto the page. You get a link like `something.netlify.app`. (A developer using the GitHub repo can skip this step; see above.)
 2. In Netlify, open the site → **Domain management** → **Add a domain** → `flaremarketing.in`. Make **flaremarketing.in** the primary domain (the pages are set up for it).
 3. In Namecheap: **Domain List → Manage** next to flaremarketing.in. Under **Nameservers**, choose **Namecheap BasicDNS**.
 4. **Advanced DNS → Host records:** delete the existing records for `@` and `www` (A records, CNAMEs, URL redirects, parking page), then add:
