@@ -3,6 +3,7 @@
   "use strict";
   var C = window.SITE_CONFIG || {};
   document.documentElement.classList.remove("no-js");
+  setTimeout(function () { document.documentElement.classList.add("settled"); }, 1400);
 
   /* ---------- Lead source: keep campaign tags from whichever page the visitor lands on ---------- */
   var UTM = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
