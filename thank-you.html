@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Request Received | Flare</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#F4F3EF">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#FFF1E4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono&family=Inter+Tight:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
@@ -17,10 +17,36 @@
 
 <header class="site-header">
   <div class="wrap nav">
-    <a class="logo" href="index.html" aria-label="Flare home">
-      <svg viewBox="0 0 978 793" aria-hidden="true"><path fill="#FF7A00" d="M0 0H551V135H169V329H809V62H978V793H427V658H809V464H169V731H0Z"/></svg>
-      Flare<small>CRM &amp; Apps</small>
-    </a>
+    <a class="logo" href="index.html" aria-label="Flare home"><svg viewBox="0 0 978 793" aria-hidden="true"><path fill="#FF7A00" d="M0 0H551V135H169V329H809V62H978V793H427V658H809V464H169V731H0Z"/></svg>Flare</a>
+    <nav id="nav-links" class="nav-links" aria-label="Main">
+      <div class="nav-group">
+        <button class="nav-drop" type="button" aria-expanded="false" aria-controls="menu-product">Product <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></button>
+        <div class="nav-menu" id="menu-product">
+          <a href="index.html#features"><b>Custom CRM</b><span>Your process, from enquiry to payment</span></a>
+          <a href="business-apps.html"><b>Business apps</b><span>One app for one job, in 24–48 hours</span></a>
+          <a href="crm-for-manufacturers.html"><b>CRM for manufacturers</b><span>Samples, quotes, dealers and Tally</span></a>
+          <a href="index.html#integrations"><b>Integrations</b><span>WhatsApp, IndiaMART, Tally and more</span></a>
+        </div>
+      </div>
+      <a href="index.html#how">How it works</a>
+      <a href="pricing.html">Pricing</a>
+      <div class="nav-group">
+        <button class="nav-drop" type="button" aria-expanded="false" aria-controls="menu-resources">Resources <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></button>
+        <div class="nav-menu" id="menu-resources">
+          <a href="custom-crm-vs-off-the-shelf.html"><b>Custom vs off-the-shelf CRM</b><span>Decide which one suits you</span></a>
+          <a href="crm-glossary.html"><b>CRM glossary</b><span>CRM terms in plain English</span></a>
+          <a href="faq.html"><b>FAQ</b><span>Cost, timelines, ownership and data</span></a>
+        </div>
+      </div>
+      <a class="btn btn-soft only-mobile" data-cfg="whatsapp" href="https://wa.me/919035717893">Message us on WhatsApp</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-soft btn-sm" data-cfg="whatsapp" href="https://wa.me/919035717893">WhatsApp us</a>
+      
+    </div>
+    <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
   </div>
 </header>
 
@@ -49,11 +75,11 @@
 </section>
 </main>
 
-<footer class="site-footer" style="padding-top:40px">
+<footer class="site-footer slim">
   <div class="wrap">
-    <div class="foot-bottom" style="margin-top:0">
-      <span>© <span data-year>2026</span> Flare Marketing. All rights reserved.</span>
-      <span><a href="privacy.html">Privacy notice</a> · <a href="index.html">Home</a></span>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Flare. All rights reserved.</span>
+      <span><a href="index.html">Home</a> &nbsp; <a href="privacy.html">Privacy notice</a></span>
     </div>
   </div>
 </footer>

@@ -3,22 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CRM for Manufacturers in India: Dealers, Quotes, Tally &amp; IndiaMART | Flare</title>
-<meta name="description" content="A custom CRM for Indian manufacturers: IndiaMART enquiries, quotations, dealer and distributor management, primary and secondary sales, orders synced to Tally, and payment follow-ups. Working prototype in 48 hours.">
-<link rel="canonical" href="https://flaremarketing.in/crm-for-manufacturers.html">
+<title>CRM for Manufacturers in India, with Tally Sync | Flare</title>
+<meta name="description" content="A custom CRM for Indian manufacturers: enquiries, samples, quotes, dealers, credit limits and orders to Tally. Prototype within 48 hours of your call.">
+<link rel="canonical" href="https://flareapps.in/crm-for-manufacturers.html">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Flare">
 <meta property="og:locale" content="en_IN">
 <meta property="og:title" content="CRM for manufacturers: enquiry to dealer order to payment, in one place">
 <meta property="og:description" content="IndiaMART enquiries, quotes, dealers, orders to Tally and collections, built around how your team sells. Working prototype in 48 hours.">
-<meta property="og:url" content="https://flaremarketing.in/crm-for-manufacturers.html">
-<meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#F4F3EF">
+<meta property="og:url" content="https://flareapps.in/crm-for-manufacturers.html">
+<meta property="og:image" content="https://flareapps.in/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Flare: custom CRMs and business apps built around your business">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#FFF1E4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono&family=Inter+Tight:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
 <script type="application/ld+json">
 {
@@ -26,29 +30,82 @@
   "@graph": [
     {
       "@type": "Service",
-      "@id": "https://flaremarketing.in/crm-for-manufacturers.html#service",
+      "@id": "https://flareapps.in/crm-for-manufacturers.html#service",
       "name": "Custom CRM for manufacturers",
       "serviceType": "CRM development for manufacturing companies",
-      "provider": { "@id": "https://flaremarketing.in/#organization" },
-      "areaServed": { "@type": "Country", "name": "India" },
-      "audience": { "@type": "BusinessAudience", "audienceType": "Manufacturers with sales teams and dealer or distributor networks" },
+      "provider": {
+        "@id": "https://flareapps.in/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Manufacturers with sales teams and dealer or distributor networks"
+      },
       "description": "A CRM built for manufacturers: enquiry capture from IndiaMART, website, WhatsApp and trade expos; quotations with price lists and discount approvals; dealer and distributor management; primary and secondary sales; field visits; orders synced to TallyPrime; credit limits and collections; service and AMC tracking."
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://flaremarketing.in/" },
-        { "@type": "ListItem", "position": 2, "name": "CRM for manufacturers", "item": "https://flaremarketing.in/crm-for-manufacturers.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://flareapps.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CRM for manufacturers",
+          "item": "https://flareapps.in/crm-for-manufacturers.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "What should a CRM for manufacturers include?", "acceptedAnswer": { "@type": "Answer", "text": "At minimum: enquiry capture from every source (IndiaMART, website, WhatsApp, calls, expos), a pipeline with your own stages, quotations from your price list, follow-up reminders, dealer and distributor records, order entry that syncs with your accounting software, and outstanding-payment tracking. Many manufacturers also need secondary-sales visibility, field-visit logging and service or AMC tracking." } },
-        { "@type": "Question", "name": "Can a CRM pull IndiaMART leads automatically?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. IndiaMART provides a Lead Manager CRM API for paid sellers. Its Push API sends enquiries to a CRM in real time, so new leads can be de-duplicated and assigned to a salesperson the moment they arrive." } },
-        { "@type": "Question", "name": "Can the CRM sync orders with Tally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. TallyPrime supports integration through XML over HTTP, so customers, products, sales orders and invoices can be exchanged between the CRM and Tally. The exact sync depends on how your Tally is set up, which we check on the blueprint call." } },
-        { "@type": "Question", "name": "Is this a replacement for our ERP?", "acceptedAnswer": { "@type": "Answer", "text": "No. The CRM covers everything from enquiry to order to payment follow-up and connects to your existing accounting or ERP system. Production planning, inventory and accounting stay in the system you already use." } },
-        { "@type": "Question", "name": "Can dealers use it too?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Dealers and distributors can get their own restricted login or a separate ordering app to place orders, view schemes and check outstanding dues, while seeing only their own data." } }
+        {
+          "@type": "Question",
+          "name": "What should a CRM for manufacturers include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At minimum: enquiry capture from every source (IndiaMART, website, WhatsApp, calls, expos), a pipeline with your own stages, quotations from your price list, follow-up reminders, dealer and distributor records, order entry that syncs with your accounting software, and outstanding-payment tracking. Many manufacturers also need secondary-sales visibility, field-visit logging and service or AMC tracking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a CRM pull IndiaMART leads automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. IndiaMART provides a Lead Manager CRM API for paid sellers. Its Push API sends enquiries to a CRM in real time, so new leads can be de-duplicated and assigned to a salesperson the moment they arrive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the CRM sync orders with Tally?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. TallyPrime supports integration through XML over HTTP, so customers, products, sales orders and invoices can be exchanged between the CRM and Tally. The exact sync depends on how your Tally is set up, which we check on the blueprint call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this a replacement for our ERP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The CRM covers everything from enquiry to order to payment follow-up and connects to your existing accounting or ERP system. Production planning, inventory and accounting stay in the system you already use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can dealers use it too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Dealers and distributors can get their own restricted login or a separate ordering app to place orders, view schemes and check outstanding dues, while seeing only their own data."
+          }
+        }
       ]
     }
   ]
@@ -60,21 +117,35 @@
 
 <header class="site-header">
   <div class="wrap nav">
-    <a class="logo" href="index.html" aria-label="Flare home">
-      <svg viewBox="0 0 978 793" aria-hidden="true"><path fill="#FF7A00" d="M0 0H551V135H169V329H809V62H978V793H427V658H809V464H169V731H0Z"/></svg>
-      Flare<small>CRM &amp; Apps</small>
-    </a>
+    <a class="logo" href="index.html" aria-label="Flare home"><svg viewBox="0 0 978 793" aria-hidden="true"><path fill="#FF7A00" d="M0 0H551V135H169V329H809V62H978V793H427V658H809V464H169V731H0Z"/></svg>Flare</a>
     <nav id="nav-links" class="nav-links" aria-label="Main">
+      <div class="nav-group">
+        <button class="nav-drop" type="button" aria-expanded="false" aria-controls="menu-product">Product <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></button>
+        <div class="nav-menu" id="menu-product">
+          <a href="index.html#features"><b>Custom CRM</b><span>Your process, from enquiry to payment</span></a>
+          <a href="business-apps.html"><b>Business apps</b><span>One app for one job, in 24–48 hours</span></a>
+          <a href="crm-for-manufacturers.html" aria-current="page"><b>CRM for manufacturers</b><span>Samples, quotes, dealers and Tally</span></a>
+          <a href="index.html#integrations"><b>Integrations</b><span>WhatsApp, IndiaMART, Tally and more</span></a>
+        </div>
+      </div>
       <a href="index.html#how">How it works</a>
-      <a href="crm-for-manufacturers.html" aria-current="page">For manufacturers</a>
-      <a href="business-apps.html">Apps</a>
-      <a href="crm-glossary.html">CRM glossary</a>
-      <a href="faq.html">FAQ</a>
-      <a class="btn btn-primary" href="book.html?utm_content=manufacturing">Book a free blueprint call <span class="arrow" aria-hidden="true">→</span></a>
+      <a href="pricing.html">Pricing</a>
+      <div class="nav-group">
+        <button class="nav-drop" type="button" aria-expanded="false" aria-controls="menu-resources">Resources <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></button>
+        <div class="nav-menu" id="menu-resources">
+          <a href="custom-crm-vs-off-the-shelf.html"><b>Custom vs off-the-shelf CRM</b><span>Decide which one suits you</span></a>
+          <a href="crm-glossary.html"><b>CRM glossary</b><span>CRM terms in plain English</span></a>
+          <a href="faq.html"><b>FAQ</b><span>Cost, timelines, ownership and data</span></a>
+        </div>
+      </div>
+      <a class="btn btn-soft only-mobile" data-cfg="whatsapp" href="https://wa.me/919035717893">Message us on WhatsApp</a>
     </nav>
-    <a class="btn btn-primary btn-sm btn-nav" href="book.html?utm_content=manufacturing">Book a free call <span class="arrow" aria-hidden="true">→</span></a>
+    <div class="nav-cta">
+      <a class="btn btn-soft btn-sm" data-cfg="whatsapp" href="https://wa.me/919035717893">WhatsApp us</a>
+      <a class="btn btn-primary btn-sm" href="book.html?utm_content=manufacturing">Book a free call <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
     <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu">
-      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
     </button>
   </div>
 </header>
@@ -86,9 +157,8 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span>CRM for manufacturers</nav>
     <div class="hero-grid">
       <div>
-        <p class="eyebrow">CRM for manufacturers · Dealers · Distributors</p>
-        <h1>From IndiaMART enquiry to dealer order to payment, <span class="hl">in one place.</span></h1>
-        <p class="lead">A CRM built around how a manufacturing sales team actually works: samples, quotes, discount approvals, dealers, credit limits and Tally. Not a generic sales tool your team will abandon in a month. <strong>Working prototype on your own data in 48 hours.</strong></p>
+        <h1><span class="light">A CRM for manufacturers,</span> from enquiry to dealer order to payment</h1>
+        <p class="lead">A CRM built around how a manufacturing sales team actually works: samples, quotes, discount approvals, dealers, credit limits and Tally. Not a generic sales tool your team will abandon in a month. <strong>See a working prototype on a sample of your own data within 48 hours of your blueprint call.</strong></p>
         <div class="cta-row">
           <a class="btn btn-primary" href="book.html?utm_content=manufacturing">Book a free CRM blueprint call <span class="arrow" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="#flow">See the workflow</a>
@@ -100,7 +170,7 @@
         </ul>
       </div>
       <div class="board" role="img" aria-label="Illustration of a sample dealer dashboard showing orders, outstanding payments and follow-ups">
-        <div class="board-top"><span class="board-title">Dealer network · Owner view</span><span class="board-tag">Sample data · illustrative</span></div>
+        <div class="board-top"><span class="board-title">Dealer network · Owner view</span><span class="board-tag">Sample data</span></div>
         <div class="board-stats">
           <div><b>142</b><span>Active dealers</span></div>
           <div><b>₹38.2L</b><span>Outstanding</span></div>
@@ -132,8 +202,7 @@
 <section class="dark">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow"><span class="num">01</span> Sound familiar?</p>
-      <h2>Manufacturing sales breaks in places a generic CRM was never designed for.</h2>
+      <h2>Manufacturing sales has steps <span class="hl">a generic CRM misses</span></h2>
     </div>
     <div class="grid grid-3">
       <div class="tile symptom reveal"><span class="x" aria-hidden="true">✕</span><div><h3>IndiaMART leads go cold</h3><p>Enquiries pile up in the Lead Manager app. By the time someone calls back, the buyer has three other quotes.</p></div></div>
@@ -149,7 +218,6 @@
 <section id="flow">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow"><span class="num">02</span> The workflow</p>
       <h2>One system from first enquiry to money in the bank.</h2>
       <p class="answer">A manufacturing CRM should follow the full lead-to-cash cycle: capture the enquiry, quote it, convert it to an order, sync it to accounts, track dispatch and chase the payment. Every step has an owner and a deadline.</p>
     </div>
@@ -167,8 +235,7 @@
 <section class="tinted">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow"><span class="num">03</span> Built for manufacturers</p>
-      <h2>The modules manufacturing sales teams ask us for.</h2>
+      <h2>Modules built for the way manufacturers sell.</h2>
       <p class="lead">You pick what goes in. Your blueprint decides the build, not a feature list.</p>
     </div>
     <div class="modules reveal">
@@ -188,7 +255,6 @@
 <section>
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow"><span class="num">04</span> One system, four views</p>
       <h2>Everyone sees exactly what they need. Nobody sees what they shouldn't.</h2>
     </div>
     <div class="grid grid-4">
@@ -203,7 +269,6 @@
 <section class="dark section-tight">
   <div class="wrap split">
     <div class="reveal">
-      <p class="eyebrow"><span class="num">05</span> Integrations</p>
       <h2>Plugs into the systems your factory already runs on.</h2>
       <p class="lead">We don't replace your accounting or ERP. The CRM sits in front of it and keeps it fed.</p>
     </div>
@@ -223,8 +288,7 @@
 <section>
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow"><span class="num">06</span> Questions manufacturers ask</p>
-      <h2>Before you book.</h2>
+      <h2>Questions manufacturers ask</h2>
     </div>
     <div class="faq">
       <details><summary>What should a CRM for manufacturers include?</summary><div class="a"><p>At minimum: enquiry capture from every source (IndiaMART, website, WhatsApp, calls, expos), a pipeline with your own stages, quotations from your price list, follow-up reminders, dealer and distributor records, order entry that syncs with your accounting software, and outstanding-payment tracking. Many manufacturers also need secondary-sales visibility, field-visit logging and service or AMC tracking.</p></div></details>
@@ -239,7 +303,6 @@
 <section class="dark on-dark" id="blueprint">
   <div class="wrap offer-grid">
     <div class="reveal">
-      <p class="eyebrow">Start here</p>
       <h2>See your own sales process as a working CRM, in 48 hours.</h2>
       <p class="lead">Book a free 30-minute blueprint call. We map your enquiry-to-payment flow, check your IndiaMART and Tally setup, and plan your prototype. You keep the blueprint either way.</p>
       <div class="cta-row" style="margin-top:28px">
@@ -269,49 +332,46 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="logo" href="index.html" aria-label="Flare home">
-          <svg viewBox="0 0 978 793" aria-hidden="true"><path fill="#FF7A00" d="M0 0H551V135H169V329H809V62H978V793H427V658H809V464H169V731H0Z"/></svg>
-          Flare<small>CRM &amp; Apps</small>
-        </a>
-        <p class="foot-tag">Custom CRMs and business apps for Indian manufacturers and growing sales teams. A working prototype in 48 hours.</p>
-        <a class="btn btn-primary btn-sm" href="book.html">Book a free blueprint call <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="logo" href="index.html" aria-label="Flare home"><svg viewBox="0 0 978 793" aria-hidden="true"><path fill="#FF7A00" d="M0 0H551V135H169V329H809V62H978V793H427V658H809V464H169V731H0Z"/></svg>Flare</a>
+        <p class="foot-tag">Custom CRMs and business apps, built around how your team already works.</p>
+        <a class="btn btn-primary btn-sm" href="book.html?utm_content=manufacturing">Book a free call <span class="arrow" aria-hidden="true">→</span></a>
       </div>
       <div>
-        <h4>Services</h4>
+        <h4>Product</h4>
         <ul>
-          <li><a href="index.html">Custom CRM development</a></li>
+          <li><a href="index.html#features">Custom CRM</a></li>
+          <li><a href="business-apps.html">Business apps</a></li>
           <li><a href="crm-for-manufacturers.html">CRM for manufacturers</a></li>
-          <li><a href="business-apps.html">Business apps in 24–48 hours</a></li>
-          <li><a href="book.html">Free CRM blueprint call</a></li>
+          <li><a href="index.html#integrations">Integrations</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
         <h4>Resources</h4>
         <ul>
+          <li><a href="index.html#how">How it works</a></li>
           <li><a href="custom-crm-vs-off-the-shelf.html">Custom vs off-the-shelf CRM</a></li>
           <li><a href="crm-glossary.html">CRM glossary</a></li>
           <li><a href="faq.html">FAQ</a></li>
-          <li><a href="llms.txt">llms.txt</a></li>
         </ul>
       </div>
       <div>
         <h4>Contact</h4>
         <ul>
+          <li><a data-cfg="whatsapp" href="https://wa.me/919035717893">WhatsApp<br>+91&nbsp;90357&nbsp;17893</a></li>
           <li><a data-cfg="email" data-cfg-text href="#" hidden>Email</a></li>
-          <li><a data-cfg="whatsapp" href="#" hidden>WhatsApp us</a></li>
           <li><a data-cfg="phone" data-cfg-text href="#" hidden>Call</a></li>
           <li><a href="book.html">Book a call</a></li>
-          <li><a href="privacy.html">Privacy notice</a></li>
         </ul>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© <span data-year>2026</span> Flare Marketing. All rights reserved.</span>
-      <span>Built in India · You own your code and data.</span>
+      <span>© <span data-year>2026</span> Flare. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy notice</a></span>
     </div>
-    <div class="foot-word" aria-hidden="true">flare</div>
   </div>
 </footer>
+<a class="wa-float" data-cfg="whatsapp" href="https://wa.me/919035717893" aria-label="Message Flare on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5Z"/><path d="M8.5 10h7M8.5 13.5h4.5"/></svg></a>
 
 <script src="assets/js/config.js"></script>
 <script src="assets/js/main.js" defer></script>

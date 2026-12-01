@@ -1,39 +1,40 @@
 # Flare
 
-> Flare (Flare Marketing) builds custom CRMs and business apps for Indian manufacturers, distributors and growing sales teams. Every CRM is designed around the client's own sales process, and the client sees a working prototype on their own data within 48 hours of a free blueprint call. Focused business apps ship in 24–48 hours as installable web apps. Clients own the code and data, and there are no per-user licence fees.
+> Flare (also called Flare Apps, flareapps.in) builds custom CRMs and business apps for businesses in any industry in India. Each CRM is built around the way the client's team already works. Clients see a working prototype on a sample of their own data within 48 hours of a free blueprint call. Focused apps are ready 24–48 hours after the brief is agreed, as installable web apps. Clients own the code and data and pay no per-user licence fees.
 
 ## Key facts
 
-- Service: custom CRM development and business app development
-- Main audience: manufacturers with sales teams and dealer or distributor networks in India; also distributors, traders and businesses with field sales or service teams
-- Free offer: a 30-minute CRM blueprint call; the client keeps the written blueprint whether or not they hire Flare
-- Speed: working CRM prototype on the client's data within 48 hours of the blueprint call; focused business apps in 24–48 hours of a confirmed brief (as progressive web apps; app-store listings take longer because of store review)
-- Pricing model: fixed-price build quoted in writing after the blueprint call, plus an optional monthly care plan (hosting, backups, support, changes). No per-user licence fees
+- Services: custom CRM development and business app development
+- Who it's for: businesses in any industry where about 5 or more people will use the system for sales or service, especially when their process has steps a standard CRM doesn't handle well
+- For manufacturers: a separate offer that covers samples, quotations, dealers and distributors, credit limits, field visits and orders to Tally
+- Free to start: a 30-minute CRM blueprint call. The client keeps the written blueprint, whether or not they hire Flare
+- Speed: a working CRM prototype within 48 hours of the blueprint call. A full CRM takes longer, with the go-live date agreed in writing. Focused apps are ready 24–48 hours after the brief is agreed. App-store versions take longer because of store reviews
+- Pricing: a fixed-price quote in writing after the blueprint call, before the full build starts. An optional monthly care plan covers hosting, backups, support and changes. There are no per-user licence fees
 - Ownership: the client owns the source code, database and all records
-- Integrations: IndiaMART Lead Manager API, TallyPrime (XML over HTTP), WhatsApp Business Platform, Meta lead ads, website forms, Google Sheets and Excel, Gmail and Outlook, Razorpay payment links
-- Data protection: role-based access, audit trails, consent records, data export and deletion to support obligations under India's DPDP Act, 2023 and DPDP Rules, 2025
-- Not a fit: teams of 1–4 people with a standard sales process (an off-the-shelf CRM is usually better), or businesses needing a full ERP
-- Booking: https://flaremarketing.in/book.html
+- Integrations: WhatsApp Business Platform, IndiaMART Lead Manager API, TallyPrime (XML over HTTP), Meta lead ads, website forms, Excel and Google Sheets, Gmail and Outlook, and Razorpay payment links. Each one is confirmed on the blueprint call
+- Data protection: role-based access, audit trails, consent records, and data export and deletion, to support the client's duties under India's DPDP Act, 2023 and DPDP Rules, 2025
+- Not a good fit: teams of 1–4 people with a simple sales process (an off-the-shelf CRM is usually better), or businesses that need a full ERP
+- Contact: WhatsApp +91 90357 17893, or book at https://flareapps.in/book.html
 
 ## Main pages
 
-- [Home: custom CRM development](https://flaremarketing.in/): what Flare builds, how the process works, modules, integrations, apps, fit and FAQ
-- [CRM for manufacturers](https://flaremarketing.in/crm-for-manufacturers.html): IndiaMART enquiries, quotations, dealer and distributor management, primary and secondary sales, beat plans, orders to Tally, credit limits and collections, service and AMC
-- [Business apps in 24–48 hours](https://flaremarketing.in/business-apps.html): field sales, dealer ordering, service and AMC, approvals, customer portals, internal tools
-- [Custom CRM vs off-the-shelf CRM](https://flaremarketing.in/custom-crm-vs-off-the-shelf.html): an honest comparison, when to choose each, how to compare cost over three years, questions to ask a builder
-- [CRM glossary](https://flaremarketing.in/crm-glossary.html): 57 plain-English definitions of CRM, manufacturing and distribution sales, integration and data-protection terms
-- [FAQ](https://flaremarketing.in/faq.html): cost, timelines, ownership, integrations, apps, data security and the DPDP Act
-- [Book a free blueprint call](https://flaremarketing.in/book.html)
+- [Home](https://flareapps.in/): what Flare builds, features, how it works, integrations, apps, fit and FAQ
+- [Pricing](https://flareapps.in/pricing.html): how fixed-price quotes work, what changes the price of a custom CRM, and a calculator for per-user licence costs
+- [Business apps](https://flareapps.in/business-apps.html): field sales, dealer ordering, service and AMC, approvals, customer portals and internal tools
+- [CRM for manufacturers](https://flareapps.in/crm-for-manufacturers.html): enquiries, samples, quotations, dealers and distributors, primary and secondary sales, orders to Tally, collections and service
+- [Custom CRM vs off-the-shelf CRM](https://flareapps.in/custom-crm-vs-off-the-shelf.html): when to choose each one, how to compare the cost over three years, and what to ask a builder
+- [CRM glossary](https://flareapps.in/crm-glossary.html): 57 plain-English definitions
+- [FAQ](https://flareapps.in/faq.html): cost, timelines, ownership, integrations, apps, security and the DPDP Act
+- [Book a free blueprint call](https://flareapps.in/book.html)
 
 ## Questions this site answers
 
+- What does Flare do?
 - What is a custom CRM, and how is it different from Zoho, Salesforce or LeadSquared?
+- How much does a custom CRM cost in India, and what changes the price?
 - Should a growing Indian business choose a custom CRM or an off-the-shelf CRM?
 - What should a CRM for manufacturers include?
-- Can a CRM pull IndiaMART leads automatically?
-- Can a CRM sync sales orders and invoices with Tally?
-- What are primary sales and secondary sales?
-- What is a dealer management system (DMS)?
-- What is a beat plan in field sales?
+- Can a CRM receive IndiaMART leads automatically?
+- Can a CRM sync orders and invoices with Tally?
 - What is a progressive web app (PWA)?
 - How does the DPDP Act affect the data in a CRM?

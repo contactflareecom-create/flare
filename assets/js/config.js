@@ -5,10 +5,10 @@
    ============================================================ */
 window.SITE_CONFIG = {
   brand: "Flare",
-  company: "Flare Marketing",
+  company: "Flare",
 
   // Contact
-  email: "",            // e.g. "hello@yourdomain.com"
+  email: "",            // e.g. "hello@flareapps.in"
   whatsapp: "919035717893",         // digits only with country code, e.g. "919876543210"
   phone: "",                      // display format, e.g. "+91 98765 43210"
 

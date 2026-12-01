@@ -16,4 +16,4 @@ User-agent: Bingbot
 Allow: /
 Disallow: /thank-you.html
 
-Sitemap: https://flaremarketing.in/sitemap.xml
+Sitemap: https://flareapps.in/sitemap.xml
