@@ -21,5 +21,11 @@ window.SITE_CONFIG = {
   // If this is blank, the form opens WhatsApp (or email) with the answers pre-filled.
   formEndpoint: "",
   // Some services (e.g. Web3Forms) need an access key sent as a field.
-  formAccessKey: ""
+  formAccessKey: "",
+
+  // Tracking
+  // Meta Pixel ID (digits only), from Meta Events Manager. Blank = no Pixel.
+  metaPixelId: "",
+  // Vercel Web Analytics: needs Web Analytics switched on in the Vercel project first.
+  vercelAnalytics: true
 };

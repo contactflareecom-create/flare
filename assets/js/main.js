@@ -5,6 +5,31 @@
   document.documentElement.classList.remove("no-js");
   setTimeout(function () { document.documentElement.classList.add("settled"); }, 1400);
 
+  /* ---------- Tracking: Meta Pixel + Vercel Web Analytics (both switched on from config.js) ---------- */
+  if (C.metaPixelId) {
+    /* Meta's standard Pixel loader */
+    !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+    window.fbq("init", String(C.metaPixelId).replace(/\D/g, ""));
+    window.fbq("track", "PageView");
+  }
+  if (C.vercelAnalytics) {
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    var vs = document.createElement("script");
+    vs.defer = true; vs.src = "/_vercel/insights/script.js";
+    document.head.appendChild(vs);
+  }
+  function track(event, params) {
+    try { if (window.fbq) window.fbq("track", event, params || {}); } catch (e) { /* tracking must never break the page */ }
+    try { if (window.va) window.va("event", { name: event }); } catch (e) {}
+  }
+  // A tap on any WhatsApp link counts as a contact.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest('a[href^="https://wa.me/"]') : null;
+    if (a) track("Contact", { method: "whatsapp" });
+  }, true);
+
   /* ---------- Lead source: keep campaign tags from whichever page the visitor lands on ---------- */
   var UTM = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
   var query = new URLSearchParams(window.location.search);
@@ -228,6 +253,7 @@
       var lead = {};
       data.forEach(function (v, k) { lead[k] = v; });
       function rememberName() { safeSet("flare_lead_name", String(lead.name || "").split(" ")[0]); }
+      safeSet("flare_lead_pending", "1"); // the thank-you page reports one Lead, then clears this
 
       var btn = form.querySelector('[type="submit"]');
       if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
@@ -293,6 +319,10 @@
   /* ---------- Thank-you page: booking embed ---------- */
   var embed = document.getElementById("booking-embed");
   if (embed) {
+    if (safeGet("flare_lead_pending")) {
+      track("Lead", { content_name: "CRM blueprint call" });
+      safeSet("flare_lead_pending", "");
+    }
     var name = safeGet("flare_lead_name");
     var hi = document.getElementById("hi-name");
     if (hi && name) hi.textContent = ", " + name;
