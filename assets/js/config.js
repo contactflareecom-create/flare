@@ -8,7 +8,7 @@ window.SITE_CONFIG = {
   company: "Flare",
 
   // Contact
-  email: "",            // e.g. "hello@flareapps.in"
+  email: "jeevansm122@gmail.com", // e.g. "hello@flareapps.in"
   whatsapp: "919035717893",         // digits only with country code, e.g. "919876543210"
   phone: "",                      // display format, e.g. "+91 98765 43210"
 
