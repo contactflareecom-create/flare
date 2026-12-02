@@ -14,18 +14,18 @@
 - Integrations: WhatsApp Business Platform, IndiaMART Lead Manager API, TallyPrime (XML over HTTP), Meta lead ads, website forms, Excel and Google Sheets, Gmail and Outlook, and Razorpay payment links. Each one is confirmed on the blueprint call
 - Data protection: role-based access, audit trails, consent records, and data export and deletion, to support the client's duties under India's DPDP Act, 2023 and DPDP Rules, 2025
 - Not a good fit: teams of 1–4 people with a simple sales process (an off-the-shelf CRM is usually better), or businesses that need a full ERP
-- Contact: WhatsApp +91 90357 17893, or book at https://flareapps.in/book.html
+- Contact: WhatsApp +91 90357 17893, or book at https://flareapps.in/book
 
 ## Main pages
 
 - [Home](https://flareapps.in/): what Flare builds, features, how it works, integrations, apps, fit and FAQ
-- [Pricing](https://flareapps.in/pricing.html): how fixed-price quotes work, what changes the price of a custom CRM, and a calculator for per-user licence costs
-- [Business apps](https://flareapps.in/business-apps.html): field sales, dealer ordering, service and AMC, approvals, customer portals and internal tools
-- [CRM for manufacturers](https://flareapps.in/crm-for-manufacturers.html): enquiries, samples, quotations, dealers and distributors, primary and secondary sales, orders to Tally, collections and service
-- [Custom CRM vs off-the-shelf CRM](https://flareapps.in/custom-crm-vs-off-the-shelf.html): when to choose each one, how to compare the cost over three years, and what to ask a builder
-- [CRM glossary](https://flareapps.in/crm-glossary.html): 57 plain-English definitions
-- [FAQ](https://flareapps.in/faq.html): cost, timelines, ownership, integrations, apps, security and the DPDP Act
-- [Book a free blueprint call](https://flareapps.in/book.html)
+- [Pricing](https://flareapps.in/pricing): how fixed-price quotes work, what changes the price of a custom CRM, and a calculator for per-user licence costs
+- [Business apps](https://flareapps.in/business-apps): field sales, dealer ordering, service and AMC, approvals, customer portals and internal tools
+- [CRM for manufacturers](https://flareapps.in/crm-for-manufacturers): enquiries, samples, quotations, dealers and distributors, primary and secondary sales, orders to Tally, collections and service
+- [Custom CRM vs off-the-shelf CRM](https://flareapps.in/custom-crm-vs-off-the-shelf): when to choose each one, how to compare the cost over three years, and what to ask a builder
+- [CRM glossary](https://flareapps.in/crm-glossary): 57 plain-English definitions
+- [FAQ](https://flareapps.in/faq): cost, timelines, ownership, integrations, apps, security and the DPDP Act
+- [Book a free blueprint call](https://flareapps.in/book)
 
 ## Questions this site answers
 

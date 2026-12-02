@@ -1,7 +1,7 @@
 # Search engines and AI assistants are welcome to read and cite this site.
 User-agent: *
 Allow: /
-Disallow: /thank-you.html
+Disallow: /thank-you
 
 # AI search and assistant crawlers (explicitly allowed)
 User-agent: GPTBot
@@ -14,6 +14,6 @@ User-agent: PerplexityBot
 User-agent: Google-Extended
 User-agent: Bingbot
 Allow: /
-Disallow: /thank-you.html
+Disallow: /thank-you
 
 Sitemap: https://flareapps.in/sitemap.xml

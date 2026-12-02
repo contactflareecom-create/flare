@@ -104,7 +104,7 @@
     });
   });
 
-  /* ---------- Licence cost calculator (pricing.html) ---------- */
+  /* ---------- Licence cost calculator (/pricing) ---------- */
   var calc = document.getElementById("calc");
   if (calc) {
     var inr = new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 });
@@ -157,7 +157,7 @@
     els.forEach(function (el) { el.classList.add("in"); });
   }
 
-  /* ---------- Booking form (book.html) ---------- */
+  /* ---------- Booking form (/book) ---------- */
   var form = document.getElementById("blueprint-form");
   if (form) initForm(form);
 
@@ -269,7 +269,7 @@
       function done() {
         rememberName();
         if (window.dataLayer) window.dataLayer.push({ event: "generate_lead", form: "crm_blueprint" });
-        window.location.href = "thank-you.html";
+        window.location.href = "/thank-you";
       }
 
       function fallback(lead) {
@@ -286,7 +286,7 @@
           if (url.indexOf("https://wa.me/") === 0) {
             // Open WhatsApp in a new tab/app and move this tab to the confirmation page.
             var w = window.open(url, "_blank");
-            if (w) { try { w.opener = null; } catch (e) {} window.location.href = "thank-you.html"; }
+            if (w) { try { w.opener = null; } catch (e) {} window.location.href = "/thank-you"; }
             else {
               // Pop-up blocked (or an embedded preview): offer a real link instead of navigating away.
               if (btn) { btn.disabled = false; btn.textContent = "Send on WhatsApp & book my call"; }
@@ -298,13 +298,13 @@
                 var link = document.createElement("a");
                 link.className = "btn btn-primary"; link.href = url; link.target = "_blank"; link.rel = "noopener";
                 link.innerHTML = 'Open WhatsApp with my answers <span class="arrow" aria-hidden="true">→</span>';
-                link.addEventListener("click", function () { setTimeout(function () { window.location.href = "thank-you.html"; }, 800); });
+                link.addEventListener("click", function () { setTimeout(function () { window.location.href = "/thank-you"; }, 800); });
                 status.appendChild(note); status.appendChild(link);
               }
             }
           } else {
             window.location.href = url; // mailto: keeps this page open
-            setTimeout(function () { window.location.href = "thank-you.html"; }, 1200);
+            setTimeout(function () { window.location.href = "/thank-you"; }, 1200);
           }
         } else {
           if (btn) { btn.disabled = false; btn.textContent = "Send on WhatsApp & book my call"; }
